@@ -8,10 +8,16 @@ padding: 0;
 box-sizing: border-box;
 }
 body {
-font-family: 'Arial', sans-serif;
-line-height: 1.6;
-color: #333;
+    font-family: 'Poppins', sans-serif;  /* CHANGED! */
+    line-height: 1.6;
+    color: #333;
 }
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
 /* Container for consistent width */
 .container {
 max-width: 1200px;
@@ -56,12 +62,19 @@ HERO SECTION
 .hero {
 background-color: #d000ff;
 color: #ffffff;
-padding: 100px 0;
+padding: 120px 0;
 text-align: center;
 }
+.hero-subtitle {
+    font-size: 22px;
+    margin-bottom: 40px;  /* Increased from 30px */
+    max-width: 700px;     /* ADD THIS */
+    margin-left: auto;    /* ADD THIS */
+    margin-right: auto;   /* ADD THIS */
+}
 .hero-title {
-font-size: 48px;
-margin-bottom: 20px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);  /* ADD THIS! */
 }
 .hero-subtitle {
 font-size: 20px;
@@ -71,12 +84,14 @@ margin-bottom: 30px;
 BUTTONS
 =================================== */
 .btn {
-padding: 15px 20px 40px;
-font-size: 22px;
-border: none;
-border-radius: 5px;
-cursor: pointer;
-transition: transform 0.3s ease, opacity 0.3s ease; /* ADD THIS */
+    padding: 15px 35px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;  /* ADD THIS - semi-bold */
+    font-family: 'Poppins', sans-serif;  /* ADD THIS */
+    transition: transform 0.3s ease, opacity 0.3s ease;
 }
 .btn:hover {
 transform: translateY(-2px);

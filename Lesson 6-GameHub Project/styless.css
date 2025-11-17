@@ -25,6 +25,7 @@ HEADER SECTION
 background-color: #973089;
 padding: 20px 0;
 }
+
 .main-header .container {
 display: flex;
 justify-content: space-between;
@@ -40,6 +41,14 @@ color: #ffffff;
 color: #ffffff;
 text-decoration: none;
 margin-left: 30px;
+transition: color 0.3s ease; /* ADD THIS LINE */
+}
+.main-nav a:hover {
+color: #3498db;
+}
+.main-nav a:focus {
+outline: 2px solid #3498db;
+outline-offset: 4px;
 }
 /* ===================================
 HERO SECTION
@@ -67,8 +76,32 @@ font-size: 22px;
 border: none;
 border-radius: 5px;
 cursor: pointer;
+transition: transform 0.3s ease, opacity 0.3s ease; /* ADD THIS */
+}
+.btn:hover {
+transform: translateY(-2px);
+opacity: 0.9;
+}
+.btn:active {
+transform: translateY(0);
 }
 .btn-primary {
-background-color: #1e8c00;
+background-color: #4d6b44;
 color: #ffffff;
+}
+.features-grid {
+display: flex; /* Activate Flexbox */
+justify-content: space-between; /* Distribute space */
+gap: 30px; /* Space between items */
+}
+.feature-card {
+flex: 1; /* Each card takes equal width */
+padding: 40px 30px; /* 40px top/bottom, 30px left/right */
+box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+border-radius: 12px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.feature-card:hover {
+transform: translateY(-10px); /* Lift up 10px */
+box-shadow: 0 10px 25px rgba(0,0,0,0.15); /* Stronger shadow */
 }
